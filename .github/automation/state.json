@@ -272,27 +272,15 @@
     268,
     270,
     271,
-    276
+    276,
+    272,
+    273,
+    274
   ],
   "revisits": {},
-  "last_session_day": "2026-11-28",
-  "day_number": 118,
+  "last_session_day": "2026-11-29",
+  "day_number": 119,
   "recent": [
-    {
-      "date": "2026-11-14",
-      "name": "Non-overlapping Intervals",
-      "step": 12
-    },
-    {
-      "date": "2026-11-14",
-      "name": "Binary Tree Representation in C++",
-      "step": 13
-    },
-    {
-      "date": "2026-11-14",
-      "name": "Preorder Traversal of Binary Tree",
-      "step": 13
-    },
     {
       "date": "2026-11-14",
       "name": "Inorder Traversal of Binary Tree",
@@ -476,6 +464,21 @@
     {
       "date": "2026-11-28",
       "name": "Find K-th smallest and largest element in BST",
+      "step": 14
+    },
+    {
+      "date": "2026-11-29",
+      "name": "Ceil in a Binary Search Tree",
+      "step": 14
+    },
+    {
+      "date": "2026-11-29",
+      "name": "Floor in a Binary Search Tree",
+      "step": 14
+    },
+    {
+      "date": "2026-11-29",
+      "name": "Insert a given Node in Binary Search Tree",
       "step": 14
     }
   ]

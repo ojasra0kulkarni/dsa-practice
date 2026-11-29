@@ -3,7 +3,7 @@
 Working through [Striver's A2Z DSA Sheet](https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2) in C++.
 One folder per step, one file per problem. Nothing fancy — just keeping myself honest.
 
-**250 / 403 solved (62.0%)**
+**276 / 403 solved (68.5%)**
 
 ## Progress by step
 
@@ -19,8 +19,8 @@ One folder per step, one file per problem. Nothing fancy — just keeping myself
 | 10 | Sliding Window and Two Pointer | 12/12 | `██████████████████` |
 | 11 | Heaps | 17/17 | `██████████████████` |
 | 12 | Greedy Algorithms | 15/15 | `██████████████████` |
-| 13 | Binary Trees | 16/35 | `████████░░░░░░░░░░` |
-| 14 | Binary Search Trees | 0/16 | `░░░░░░░░░░░░░░░░░░` |
+| 13 | Binary Trees | 35/35 | `██████████████████` |
+| 14 | Binary Search Trees | 7/16 | `████████░░░░░░░░░░` |
 | 15 | Graphs | 0/50 | `░░░░░░░░░░░░░░░░░░` |
 | 16 | Dynamic Programming | 0/53 | `░░░░░░░░░░░░░░░░░░` |
 | 17 | Tries | 0/6 | `░░░░░░░░░░░░░░░░░░` |
@@ -28,18 +28,18 @@ One folder per step, one file per problem. Nothing fancy — just keeping myself
 
 ## Recently solved
 
-- `2026-11-20` — Check if two trees are identical or not
-- `2026-11-19` — Diameter of Binary Tree
-- `2026-11-19` — Check if the Binary Tree is height-balanced or not
-- `2026-11-19` — Height of a Binary Tree
-- `2026-11-18` — Zig Zag Traversal of Binary Tree
-- `2026-11-18` — Maximum path sum
-- `2026-11-17` — Preorder Inorder and Postorder Traversal in one Traversal
-- `2026-11-17` — Postorder Traversal of Binary Tree using 1 stack
-- `2026-11-16` — Postorder Traversal of Binary Tree using 2 stacks
-- `2026-11-15` — Iterative Inorder Traversal of Binary Tree
-- `2026-11-15` — Iterative Preorder Traversal of Binary Tree
-- `2026-11-15` — Level order Traversal
+- `2026-11-29` — Insert a given Node in Binary Search Tree
+- `2026-11-29` — Floor in a Binary Search Tree
+- `2026-11-29` — Ceil in a Binary Search Tree
+- `2026-11-28` — Find K-th smallest and largest element in BST
+- `2026-11-28` — Find Min and Max in BST
+- `2026-11-28` — Search in a Binary Search Tree
+- `2026-11-28` — Flatten Binary Tree to Linked List
+- `2026-11-27` — Introduction to Binary Search Tree
+- `2026-11-27` — Morris Inorder Traversal of a Binary Tree
+- `2026-11-26` — Serialize and deserialize Binary Tree
+- `2026-11-25` — Count total Nodes in a COMPLETE Binary Tree
+- `2026-11-25` — Construct Binary Tree from postorder and inorder
 
 ## Layout
 
