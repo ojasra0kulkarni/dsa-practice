@@ -275,32 +275,16 @@
     276,
     272,
     273,
-    274
+    274,
+    275,
+    277,
+    278,
+    279
   ],
   "revisits": {},
-  "last_session_day": "2026-11-29",
-  "day_number": 119,
+  "last_session_day": "2026-11-30",
+  "day_number": 120,
   "recent": [
-    {
-      "date": "2026-11-14",
-      "name": "Inorder Traversal of Binary Tree",
-      "step": 13
-    },
-    {
-      "date": "2026-11-14",
-      "name": "Postorder Traversal of Binary Tree",
-      "step": 13
-    },
-    {
-      "date": "2026-11-15",
-      "name": "Level order Traversal",
-      "step": 13
-    },
-    {
-      "date": "2026-11-15",
-      "name": "Iterative Preorder Traversal of Binary Tree",
-      "step": 13
-    },
     {
       "date": "2026-11-15",
       "name": "Iterative Inorder Traversal of Binary Tree",
@@ -479,6 +463,26 @@
     {
       "date": "2026-11-29",
       "name": "Insert a given Node in Binary Search Tree",
+      "step": 14
+    },
+    {
+      "date": "2026-11-30",
+      "name": "Delete a Node in Binary Search Tree",
+      "step": 14
+    },
+    {
+      "date": "2026-11-30",
+      "name": "Check if a tree is a BST or BT",
+      "step": 14
+    },
+    {
+      "date": "2026-11-30",
+      "name": "LCA in Binary Search Tree",
+      "step": 14
+    },
+    {
+      "date": "2026-11-30",
+      "name": "Construct a BST from a preorder traversal",
       "step": 14
     }
   ]
