@@ -279,17 +279,13 @@
     275,
     277,
     278,
-    279
+    279,
+    280
   ],
   "revisits": {},
-  "last_session_day": "2026-11-30",
-  "day_number": 120,
+  "last_session_day": "2026-12-01",
+  "day_number": 121,
   "recent": [
-    {
-      "date": "2026-11-15",
-      "name": "Iterative Inorder Traversal of Binary Tree",
-      "step": 13
-    },
     {
       "date": "2026-11-16",
       "name": "Postorder Traversal of Binary Tree using 2 stacks",
@@ -483,6 +479,11 @@
     {
       "date": "2026-11-30",
       "name": "Construct a BST from a preorder traversal",
+      "step": 14
+    },
+    {
+      "date": "2026-12-01",
+      "name": "Inorder Successor and Predecessor in BST",
       "step": 14
     }
   ]
