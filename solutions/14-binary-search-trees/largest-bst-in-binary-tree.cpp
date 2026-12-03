@@ -21,3 +21,5 @@ public:
         return mx;
     }
 };
+
+// edge case: empty input handled above
