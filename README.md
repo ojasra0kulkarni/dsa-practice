@@ -3,7 +3,7 @@
 Working through [Striver's A2Z DSA Sheet](https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2) in C++.
 One folder per step, one file per problem. Nothing fancy — just keeping myself honest.
 
-**276 / 403 solved (68.5%)**
+**285 / 403 solved (70.7%)**
 
 ## Progress by step
 
@@ -20,7 +20,7 @@ One folder per step, one file per problem. Nothing fancy — just keeping myself
 | 11 | Heaps | 17/17 | `██████████████████` |
 | 12 | Greedy Algorithms | 15/15 | `██████████████████` |
 | 13 | Binary Trees | 35/35 | `██████████████████` |
-| 14 | Binary Search Trees | 7/16 | `████████░░░░░░░░░░` |
+| 14 | Binary Search Trees | 16/16 | `██████████████████` |
 | 15 | Graphs | 0/50 | `░░░░░░░░░░░░░░░░░░` |
 | 16 | Dynamic Programming | 0/53 | `░░░░░░░░░░░░░░░░░░` |
 | 17 | Tries | 0/6 | `░░░░░░░░░░░░░░░░░░` |
@@ -28,18 +28,18 @@ One folder per step, one file per problem. Nothing fancy — just keeping myself
 
 ## Recently solved
 
+- `2026-12-03` — Largest BST in Binary Tree
+- `2026-12-02` — Recover BST
+- `2026-12-02` — Two Sum In BST
+- `2026-12-02` — Merge 2 BSTs
+- `2026-12-01` — Inorder Successor and Predecessor in BST
+- `2026-11-30` — Construct a BST from a preorder traversal
+- `2026-11-30` — LCA in Binary Search Tree
+- `2026-11-30` — Check if a tree is a BST or BT
+- `2026-11-30` — Delete a Node in Binary Search Tree
 - `2026-11-29` — Insert a given Node in Binary Search Tree
 - `2026-11-29` — Floor in a Binary Search Tree
 - `2026-11-29` — Ceil in a Binary Search Tree
-- `2026-11-28` — Find K-th smallest and largest element in BST
-- `2026-11-28` — Find Min and Max in BST
-- `2026-11-28` — Search in a Binary Search Tree
-- `2026-11-28` — Flatten Binary Tree to Linked List
-- `2026-11-27` — Introduction to Binary Search Tree
-- `2026-11-27` — Morris Inorder Traversal of a Binary Tree
-- `2026-11-26` — Serialize and deserialize Binary Tree
-- `2026-11-25` — Count total Nodes in a COMPLETE Binary Tree
-- `2026-11-25` — Construct Binary Tree from postorder and inorder
 
 ## Layout
 

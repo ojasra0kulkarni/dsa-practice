@@ -283,17 +283,13 @@
     280,
     281,
     282,
-    283
+    283,
+    284
   ],
   "revisits": {},
-  "last_session_day": "2026-12-02",
-  "day_number": 122,
+  "last_session_day": "2026-12-03",
+  "day_number": 123,
   "recent": [
-    {
-      "date": "2026-11-18",
-      "name": "Maximum path sum",
-      "step": 13
-    },
     {
       "date": "2026-11-18",
       "name": "Zig Zag Traversal of Binary Tree",
@@ -487,6 +483,11 @@
     {
       "date": "2026-12-02",
       "name": "Recover BST",
+      "step": 14
+    },
+    {
+      "date": "2026-12-03",
+      "name": "Largest BST in Binary Tree",
       "step": 14
     }
   ]
