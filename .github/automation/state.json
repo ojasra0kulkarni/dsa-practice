@@ -284,17 +284,13 @@
     281,
     282,
     283,
-    284
+    284,
+    285
   ],
   "revisits": {},
-  "last_session_day": "2026-12-03",
-  "day_number": 123,
+  "last_session_day": "2026-12-04",
+  "day_number": 124,
   "recent": [
-    {
-      "date": "2026-11-18",
-      "name": "Zig Zag Traversal of Binary Tree",
-      "step": 13
-    },
     {
       "date": "2026-11-19",
       "name": "Height of a Binary Tree",
@@ -489,6 +485,11 @@
       "date": "2026-12-03",
       "name": "Largest BST in Binary Tree",
       "step": 14
+    },
+    {
+      "date": "2026-12-04",
+      "name": "Graph Representation in C++",
+      "step": 15
     }
   ]
 }
