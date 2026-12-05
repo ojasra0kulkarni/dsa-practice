@@ -27,3 +27,5 @@ public:
         return cnt;
     }
 };
+
+// edge case: empty input handled above
