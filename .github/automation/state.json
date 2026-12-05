@@ -285,27 +285,15 @@
     282,
     283,
     284,
-    285
+    285,
+    286,
+    294,
+    287
   ],
   "revisits": {},
-  "last_session_day": "2026-12-04",
-  "day_number": 124,
+  "last_session_day": "2026-12-05",
+  "day_number": 125,
   "recent": [
-    {
-      "date": "2026-11-19",
-      "name": "Height of a Binary Tree",
-      "step": 13
-    },
-    {
-      "date": "2026-11-19",
-      "name": "Check if the Binary Tree is height-balanced or not",
-      "step": 13
-    },
-    {
-      "date": "2026-11-19",
-      "name": "Diameter of Binary Tree",
-      "step": 13
-    },
     {
       "date": "2026-11-20",
       "name": "Check if two trees are identical or not",
@@ -489,6 +477,21 @@
     {
       "date": "2026-12-04",
       "name": "Graph Representation in C++",
+      "step": 15
+    },
+    {
+      "date": "2026-12-05",
+      "name": "Connected Components",
+      "step": 15
+    },
+    {
+      "date": "2026-12-05",
+      "name": "Cycle Detection in undirected Graph (DFS)",
+      "step": 15
+    },
+    {
+      "date": "2026-12-05",
+      "name": "BFS traversal of a graph",
       "step": 15
     }
   ]
