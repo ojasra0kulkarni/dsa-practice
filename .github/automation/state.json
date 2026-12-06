@@ -288,27 +288,15 @@
     285,
     286,
     294,
-    287
+    287,
+    290,
+    288,
+    289
   ],
   "revisits": {},
-  "last_session_day": "2026-12-05",
-  "day_number": 125,
+  "last_session_day": "2026-12-06",
+  "day_number": 126,
   "recent": [
-    {
-      "date": "2026-11-20",
-      "name": "Check if two trees are identical or not",
-      "step": 13
-    },
-    {
-      "date": "2026-11-21",
-      "name": "Boundary Traversal of Binary Tree",
-      "step": 13
-    },
-    {
-      "date": "2026-11-21",
-      "name": "Vertical Order Traversal of Binary Tree",
-      "step": 13
-    },
     {
       "date": "2026-11-21",
       "name": "Top View of Binary Tree",
@@ -492,6 +480,21 @@
     {
       "date": "2026-12-05",
       "name": "BFS traversal of a graph",
+      "step": 15
+    },
+    {
+      "date": "2026-12-06",
+      "name": "Number of Islands",
+      "step": 15
+    },
+    {
+      "date": "2026-12-06",
+      "name": "DFS traversal of a graph",
+      "step": 15
+    },
+    {
+      "date": "2026-12-06",
+      "name": "Number of Provinces",
       "step": 15
     }
   ]
