@@ -291,17 +291,13 @@
     287,
     290,
     288,
-    289
+    289,
+    291
   ],
   "revisits": {},
-  "last_session_day": "2026-12-06",
-  "day_number": 126,
+  "last_session_day": "2026-12-21",
+  "day_number": 127,
   "recent": [
-    {
-      "date": "2026-11-21",
-      "name": "Top View of Binary Tree",
-      "step": 13
-    },
     {
       "date": "2026-11-21",
       "name": "Bottom View of Binary Tree",
@@ -495,6 +491,11 @@
     {
       "date": "2026-12-06",
       "name": "Number of Provinces",
+      "step": 15
+    },
+    {
+      "date": "2026-12-21",
+      "name": "Rotten Oranges",
       "step": 15
     }
   ]
