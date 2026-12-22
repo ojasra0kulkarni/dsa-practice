@@ -3,7 +3,7 @@
 Working through [Striver's A2Z DSA Sheet](https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2) in C++.
 One folder per step, one file per problem. Nothing fancy — just keeping myself honest.
 
-**285 / 403 solved (70.7%)**
+**295 / 403 solved (73.2%)**
 
 ## Progress by step
 
@@ -21,25 +21,25 @@ One folder per step, one file per problem. Nothing fancy — just keeping myself
 | 12 | Greedy Algorithms | 15/15 | `██████████████████` |
 | 13 | Binary Trees | 35/35 | `██████████████████` |
 | 14 | Binary Search Trees | 16/16 | `██████████████████` |
-| 15 | Graphs | 0/50 | `░░░░░░░░░░░░░░░░░░` |
+| 15 | Graphs | 10/50 | `████░░░░░░░░░░░░░░` |
 | 16 | Dynamic Programming | 0/53 | `░░░░░░░░░░░░░░░░░░` |
 | 17 | Tries | 0/6 | `░░░░░░░░░░░░░░░░░░` |
 | 18 | Strings - Advanced | 0/9 | `░░░░░░░░░░░░░░░░░░` |
 
 ## Recently solved
 
+- `2026-12-22` — Cycle Detection in undirected Graph (BFS)
+- `2026-12-22` — Flood Fill
+- `2026-12-21` — Rotten Oranges
+- `2026-12-06` — Number of Provinces
+- `2026-12-06` — DFS traversal of a graph
+- `2026-12-06` — Number of Islands
+- `2026-12-05` — BFS traversal of a graph
+- `2026-12-05` — Cycle Detection in undirected Graph (DFS)
+- `2026-12-05` — Connected Components
+- `2026-12-04` — Graph Representation in C++
 - `2026-12-03` — Largest BST in Binary Tree
 - `2026-12-02` — Recover BST
-- `2026-12-02` — Two Sum In BST
-- `2026-12-02` — Merge 2 BSTs
-- `2026-12-01` — Inorder Successor and Predecessor in BST
-- `2026-11-30` — Construct a BST from a preorder traversal
-- `2026-11-30` — LCA in Binary Search Tree
-- `2026-11-30` — Check if a tree is a BST or BT
-- `2026-11-30` — Delete a Node in Binary Search Tree
-- `2026-11-29` — Insert a given Node in Binary Search Tree
-- `2026-11-29` — Floor in a Binary Search Tree
-- `2026-11-29` — Ceil in a Binary Search Tree
 
 ## Layout
 

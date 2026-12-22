@@ -292,22 +292,14 @@
     290,
     288,
     289,
-    291
+    291,
+    292,
+    293
   ],
   "revisits": {},
-  "last_session_day": "2026-12-21",
-  "day_number": 127,
+  "last_session_day": "2026-12-22",
+  "day_number": 128,
   "recent": [
-    {
-      "date": "2026-11-21",
-      "name": "Bottom View of Binary Tree",
-      "step": 13
-    },
-    {
-      "date": "2026-11-21",
-      "name": "Right and Left View of Binary Tree",
-      "step": 13
-    },
     {
       "date": "2026-11-21",
       "name": "Symmetric Binary Tree",
@@ -496,6 +488,16 @@
     {
       "date": "2026-12-21",
       "name": "Rotten Oranges",
+      "step": 15
+    },
+    {
+      "date": "2026-12-22",
+      "name": "Flood Fill",
+      "step": 15
+    },
+    {
+      "date": "2026-12-22",
+      "name": "Cycle Detection in undirected Graph (BFS)",
       "step": 15
     }
   ]
