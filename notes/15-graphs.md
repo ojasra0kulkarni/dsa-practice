@@ -20,3 +20,10 @@ standard recursive dfs with visited array
 
 - graph might be disconnected but question assumes connected component from 0
 - TC O(V + E), SC O(V)
+
+## 0/1 Matrix
+
+Push all zeros to queue first and do bfs outwards.
+
+- mark visited by updating ans matrix directly
+- TC O(n * m), SC O(n * m)
