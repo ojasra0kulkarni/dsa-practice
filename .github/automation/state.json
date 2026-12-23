@@ -294,32 +294,16 @@
     289,
     291,
     292,
-    293
+    293,
+    295,
+    296,
+    297,
+    298
   ],
   "revisits": {},
-  "last_session_day": "2026-12-22",
-  "day_number": 128,
+  "last_session_day": "2026-12-23",
+  "day_number": 129,
   "recent": [
-    {
-      "date": "2026-11-21",
-      "name": "Symmetric Binary Tree",
-      "step": 13
-    },
-    {
-      "date": "2026-11-22",
-      "name": "Root to Node Path in Binary Tree",
-      "step": 13
-    },
-    {
-      "date": "2026-11-22",
-      "name": "LCA in Binary Tree",
-      "step": 13
-    },
-    {
-      "date": "2026-11-22",
-      "name": "Construct Binary Tree from inorder and preorder",
-      "step": 13
-    },
     {
       "date": "2026-11-22",
       "name": "Morris Preorder Traversal of a Binary Tree",
@@ -498,6 +482,26 @@
     {
       "date": "2026-12-22",
       "name": "Cycle Detection in undirected Graph (BFS)",
+      "step": 15
+    },
+    {
+      "date": "2026-12-23",
+      "name": "0/1 Matrix",
+      "step": 15
+    },
+    {
+      "date": "2026-12-23",
+      "name": "Surrounded Regions",
+      "step": 15
+    },
+    {
+      "date": "2026-12-23",
+      "name": "Number of Enclaves",
+      "step": 15
+    },
+    {
+      "date": "2026-12-23",
+      "name": "Word Ladder I",
       "step": 15
     }
   ]
