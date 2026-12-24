@@ -298,17 +298,13 @@
     295,
     296,
     297,
-    298
+    298,
+    300
   ],
   "revisits": {},
-  "last_session_day": "2026-12-23",
-  "day_number": 129,
+  "last_session_day": "2026-12-24",
+  "day_number": 130,
   "recent": [
-    {
-      "date": "2026-11-22",
-      "name": "Morris Preorder Traversal of a Binary Tree",
-      "step": 13
-    },
     {
       "date": "2026-11-23",
       "name": "Maximum width of a Binary Tree",
@@ -502,6 +498,11 @@
     {
       "date": "2026-12-23",
       "name": "Word Ladder I",
+      "step": 15
+    },
+    {
+      "date": "2026-12-24",
+      "name": "Number of Distinct Islands",
       "step": 15
     }
   ]

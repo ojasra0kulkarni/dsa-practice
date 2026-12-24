@@ -3,7 +3,7 @@
 Working through [Striver's A2Z DSA Sheet](https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2) in C++.
 One folder per step, one file per problem. Nothing fancy — just keeping myself honest.
 
-**299 / 403 solved (74.2%)**
+**300 / 403 solved (74.4%)**
 
 ## Progress by step
 
@@ -21,13 +21,14 @@ One folder per step, one file per problem. Nothing fancy — just keeping myself
 | 12 | Greedy Algorithms | 15/15 | `██████████████████` |
 | 13 | Binary Trees | 35/35 | `██████████████████` |
 | 14 | Binary Search Trees | 16/16 | `██████████████████` |
-| 15 | Graphs | 14/50 | `█████░░░░░░░░░░░░░` |
+| 15 | Graphs | 15/50 | `█████░░░░░░░░░░░░░` |
 | 16 | Dynamic Programming | 0/53 | `░░░░░░░░░░░░░░░░░░` |
 | 17 | Tries | 0/6 | `░░░░░░░░░░░░░░░░░░` |
 | 18 | Strings - Advanced | 0/9 | `░░░░░░░░░░░░░░░░░░` |
 
 ## Recently solved
 
+- `2026-12-24` — Number of Distinct Islands
 - `2026-12-23` — Word Ladder I
 - `2026-12-23` — Number of Enclaves
 - `2026-12-23` — Surrounded Regions
@@ -39,7 +40,6 @@ One folder per step, one file per problem. Nothing fancy — just keeping myself
 - `2026-12-06` — DFS traversal of a graph
 - `2026-12-06` — Number of Islands
 - `2026-12-05` — BFS traversal of a graph
-- `2026-12-05` — Cycle Detection in undirected Graph (DFS)
 
 ## Layout
 
