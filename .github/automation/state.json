@@ -299,17 +299,13 @@
     296,
     297,
     298,
-    300
+    300,
+    299
   ],
   "revisits": {},
-  "last_session_day": "2026-12-24",
-  "day_number": 130,
+  "last_session_day": "2026-12-25",
+  "day_number": 131,
   "recent": [
-    {
-      "date": "2026-11-23",
-      "name": "Maximum width of a Binary Tree",
-      "step": 13
-    },
     {
       "date": "2026-11-24",
       "name": "Check for Children Sum Property",
@@ -503,6 +499,11 @@
     {
       "date": "2026-12-24",
       "name": "Number of Distinct Islands",
+      "step": 15
+    },
+    {
+      "date": "2026-12-25",
+      "name": "Word Ladder II",
       "step": 15
     }
   ]
