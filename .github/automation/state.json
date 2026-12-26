@@ -300,22 +300,14 @@
     297,
     298,
     300,
-    299
+    299,
+    301,
+    302
   ],
   "revisits": {},
-  "last_session_day": "2026-12-25",
-  "day_number": 131,
+  "last_session_day": "2026-12-26",
+  "day_number": 132,
   "recent": [
-    {
-      "date": "2026-11-24",
-      "name": "Check for Children Sum Property",
-      "step": 13
-    },
-    {
-      "date": "2026-11-25",
-      "name": "Print all the Nodes at a distance of K in a Binary Tree",
-      "step": 13
-    },
     {
       "date": "2026-11-25",
       "name": "Minimum time taken to BURN the Binary Tree from a Node",
@@ -504,6 +496,16 @@
     {
       "date": "2026-12-25",
       "name": "Word Ladder II",
+      "step": 15
+    },
+    {
+      "date": "2026-12-26",
+      "name": "Bipartite Graph",
+      "step": 15
+    },
+    {
+      "date": "2026-12-26",
+      "name": "Cycle Detection in Directed Graph (DFS)",
       "step": 15
     }
   ]
