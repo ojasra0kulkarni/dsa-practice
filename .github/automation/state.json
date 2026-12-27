@@ -302,22 +302,14 @@
     300,
     299,
     301,
-    302
+    302,
+    303,
+    304
   ],
   "revisits": {},
-  "last_session_day": "2026-12-26",
-  "day_number": 132,
+  "last_session_day": "2026-12-27",
+  "day_number": 133,
   "recent": [
-    {
-      "date": "2026-11-25",
-      "name": "Minimum time taken to BURN the Binary Tree from a Node",
-      "step": 13
-    },
-    {
-      "date": "2026-11-25",
-      "name": "Construct Binary Tree from postorder and inorder",
-      "step": 13
-    },
     {
       "date": "2026-11-25",
       "name": "Count total Nodes in a COMPLETE Binary Tree",
@@ -506,6 +498,16 @@
     {
       "date": "2026-12-26",
       "name": "Cycle Detection in Directed Graph (DFS)",
+      "step": 15
+    },
+    {
+      "date": "2026-12-27",
+      "name": "Topological Sort using DFS",
+      "step": 15
+    },
+    {
+      "date": "2026-12-27",
+      "name": "Kahn's Algorithm",
       "step": 15
     }
   ]
