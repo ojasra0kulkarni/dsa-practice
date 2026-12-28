@@ -304,22 +304,14 @@
     301,
     302,
     303,
-    304
+    304,
+    305,
+    306
   ],
   "revisits": {},
-  "last_session_day": "2026-12-27",
-  "day_number": 133,
+  "last_session_day": "2026-12-28",
+  "day_number": 134,
   "recent": [
-    {
-      "date": "2026-11-25",
-      "name": "Count total Nodes in a COMPLETE Binary Tree",
-      "step": 13
-    },
-    {
-      "date": "2026-11-26",
-      "name": "Serialize and deserialize Binary Tree",
-      "step": 13
-    },
     {
       "date": "2026-11-27",
       "name": "Morris Inorder Traversal of a Binary Tree",
@@ -508,6 +500,16 @@
     {
       "date": "2026-12-27",
       "name": "Kahn's Algorithm",
+      "step": 15
+    },
+    {
+      "date": "2026-12-28",
+      "name": "Cycle Detection in Directed Graph (BFS)",
+      "step": 15
+    },
+    {
+      "date": "2026-12-28",
+      "name": "Course Schedule I",
       "step": 15
     }
   ]
