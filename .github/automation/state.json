@@ -306,17 +306,13 @@
     303,
     304,
     305,
-    306
+    306,
+    307
   ],
   "revisits": {},
-  "last_session_day": "2026-12-28",
-  "day_number": 134,
+  "last_session_day": "2026-12-29",
+  "day_number": 135,
   "recent": [
-    {
-      "date": "2026-11-27",
-      "name": "Morris Inorder Traversal of a Binary Tree",
-      "step": 13
-    },
     {
       "date": "2026-11-27",
       "name": "Introduction to Binary Search Tree",
@@ -510,6 +506,11 @@
     {
       "date": "2026-12-28",
       "name": "Course Schedule I",
+      "step": 15
+    },
+    {
+      "date": "2026-12-29",
+      "name": "Course Schedule II",
       "step": 15
     }
   ]
