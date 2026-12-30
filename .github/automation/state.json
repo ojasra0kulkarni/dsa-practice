@@ -307,27 +307,15 @@
     304,
     305,
     306,
-    307
+    307,
+    308,
+    309,
+    310
   ],
   "revisits": {},
-  "last_session_day": "2026-12-29",
-  "day_number": 135,
+  "last_session_day": "2026-12-30",
+  "day_number": 136,
   "recent": [
-    {
-      "date": "2026-11-27",
-      "name": "Introduction to Binary Search Tree",
-      "step": 14
-    },
-    {
-      "date": "2026-11-28",
-      "name": "Flatten Binary Tree to Linked List",
-      "step": 13
-    },
-    {
-      "date": "2026-11-28",
-      "name": "Search in a Binary Search Tree",
-      "step": 14
-    },
     {
       "date": "2026-11-28",
       "name": "Find Min and Max in BST",
@@ -511,6 +499,21 @@
     {
       "date": "2026-12-29",
       "name": "Course Schedule II",
+      "step": 15
+    },
+    {
+      "date": "2026-12-30",
+      "name": "Find Eventual Safe States",
+      "step": 15
+    },
+    {
+      "date": "2026-12-30",
+      "name": "Alien Dictionary",
+      "step": 15
+    },
+    {
+      "date": "2026-12-30",
+      "name": "Shortest Path in Undirected Graph with unit weights",
       "step": 15
     }
   ]
