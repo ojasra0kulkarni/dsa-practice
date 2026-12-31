@@ -310,17 +310,13 @@
     307,
     308,
     309,
-    310
+    310,
+    311
   ],
   "revisits": {},
-  "last_session_day": "2026-12-30",
-  "day_number": 136,
+  "last_session_day": "2026-12-31",
+  "day_number": 137,
   "recent": [
-    {
-      "date": "2026-11-28",
-      "name": "Find Min and Max in BST",
-      "step": 14
-    },
     {
       "date": "2026-11-28",
       "name": "Find K-th smallest and largest element in BST",
@@ -514,6 +510,11 @@
     {
       "date": "2026-12-30",
       "name": "Shortest Path in Undirected Graph with unit weights",
+      "step": 15
+    },
+    {
+      "date": "2026-12-31",
+      "name": "Shortest Path in DAG",
       "step": 15
     }
   ]
