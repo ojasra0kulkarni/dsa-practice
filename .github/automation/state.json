@@ -311,27 +311,15 @@
     308,
     309,
     310,
-    311
+    311,
+    312,
+    313,
+    314
   ],
   "revisits": {},
-  "last_session_day": "2026-12-31",
-  "day_number": 137,
+  "last_session_day": "2027-01-01",
+  "day_number": 138,
   "recent": [
-    {
-      "date": "2026-11-28",
-      "name": "Find K-th smallest and largest element in BST",
-      "step": 14
-    },
-    {
-      "date": "2026-11-29",
-      "name": "Ceil in a Binary Search Tree",
-      "step": 14
-    },
-    {
-      "date": "2026-11-29",
-      "name": "Floor in a Binary Search Tree",
-      "step": 14
-    },
     {
       "date": "2026-11-29",
       "name": "Insert a given Node in Binary Search Tree",
@@ -515,6 +503,21 @@
     {
       "date": "2026-12-31",
       "name": "Shortest Path in DAG",
+      "step": 15
+    },
+    {
+      "date": "2027-01-01",
+      "name": "Dijkstra's Algorithm",
+      "step": 15
+    },
+    {
+      "date": "2027-01-01",
+      "name": "Shortest path in a binary maze",
+      "step": 15
+    },
+    {
+      "date": "2027-01-01",
+      "name": "Path with minimum effort",
       "step": 15
     }
   ]
