@@ -27,3 +27,10 @@ Push all zeros to queue first and do bfs outwards.
 
 - mark visited by updating ans matrix directly
 - TC O(n * m), SC O(n * m)
+
+## Dijkstra's Algorithm
+
+pq greedy shortest path
+
+- use min heap via greater
+- TC O(E log V), SC O(V + E)
