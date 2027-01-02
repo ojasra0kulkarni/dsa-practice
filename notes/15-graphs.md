@@ -41,3 +41,10 @@ standard all-pairs shortest path with triple nested loops and infinity checks.
 
 - replace -1 with a very large number beforehand and restore it at the end
 - TC O(n^3), SC O(1)
+
+## Cheapest Flights Within K Stops
+
+used bfs queue since edge weights aren't uniform and stops act as levels
+
+- must check stops against k before queue push
+- TC O(K * (V + E)), SC O(V + E)

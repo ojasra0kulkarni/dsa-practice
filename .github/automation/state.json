@@ -314,22 +314,14 @@
     311,
     312,
     313,
-    314
+    314,
+    320,
+    315
   ],
   "revisits": {},
-  "last_session_day": "2027-01-01",
-  "day_number": 138,
+  "last_session_day": "2027-01-02",
+  "day_number": 139,
   "recent": [
-    {
-      "date": "2026-11-29",
-      "name": "Insert a given Node in Binary Search Tree",
-      "step": 14
-    },
-    {
-      "date": "2026-11-30",
-      "name": "Delete a Node in Binary Search Tree",
-      "step": 14
-    },
     {
       "date": "2026-11-30",
       "name": "Check if a tree is a BST or BT",
@@ -518,6 +510,16 @@
     {
       "date": "2027-01-01",
       "name": "Path with minimum effort",
+      "step": 15
+    },
+    {
+      "date": "2027-01-02",
+      "name": "Floyd Warshall Algorithm",
+      "step": 15
+    },
+    {
+      "date": "2027-01-02",
+      "name": "Cheapest Flights Within K Stops",
       "step": 15
     }
   ]
