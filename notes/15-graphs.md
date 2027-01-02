@@ -34,3 +34,10 @@ pq greedy shortest path
 
 - use min heap via greater
 - TC O(E log V), SC O(V + E)
+
+## Floyd Warshall Algorithm
+
+standard all-pairs shortest path with triple nested loops and infinity checks.
+
+- replace -1 with a very large number beforehand and restore it at the end
+- TC O(n^3), SC O(1)
